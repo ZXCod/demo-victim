@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ZXCod/demo-action@v1
+      - uses: ZXCod/demo-action@0f921d6876fddc27c059e5407991256b83e5862f  # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
